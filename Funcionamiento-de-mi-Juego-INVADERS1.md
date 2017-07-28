@@ -6,4 +6,4 @@ espaciales, lo quise hacer de esta forma pero no lo logre al 100%.
 
 LAS FUNCIONALIDADES DE MI JUEGO.
 
-
+continuaraaaa
