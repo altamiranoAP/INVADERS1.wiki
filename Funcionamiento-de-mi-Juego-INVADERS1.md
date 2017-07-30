@@ -7,8 +7,11 @@ espaciales, lo quise hacer de esta forma pero no lo logre al 100%.
 para poder comenzar a jugar:
 (Imágenes/Captura)
 
+----NO PUDE AGREGAR IMAGEN AL WIKI POR ESA RAZÓN LO HICE EN WORD Y LO HICE UN COMMIT 
+EN LA CARPETA DOCUMENTACIÓN------
+
 LAS FUNCIONALIDADES DE MI JUEGO.
 
-continuaraaaa
+continuara
 
 
